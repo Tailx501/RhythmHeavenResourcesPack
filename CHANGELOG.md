@@ -1318,3 +1318,6 @@
 
 12/11/2026:
 - Added the "Sorted" and "Unsorted" folders in "Fonts".
+
+12/13/2026:
+- Added IndustriaLTStd-Solid in the "Linotype" folder in "Fonts".
