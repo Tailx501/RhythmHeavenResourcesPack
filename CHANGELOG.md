@@ -1320,4 +1320,5 @@
 - Added the "Sorted" and "Unsorted" folders in "Fonts".
 
 12/13/2026:
+- Added FOT-TsukuBOldMinPr6-R and FOT-TsukuBOldMinPr6N-R in the "Fontworks (Monotype KK)" folder in "Fonts".
 - Added IndustriaLTStd-Solid in the "Linotype" folder in "Fonts".
